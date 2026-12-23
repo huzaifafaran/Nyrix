@@ -685,6 +685,14 @@
   padding: 24px 0;
   border-top: 1px solid var(--color-dark-rule);
 }
+.footer-contact-details {
+  display: grid;
+  gap: 6px;
+}
+.footer-contact-details a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
 .footer-contact p {
   font-size: 14px;
   color: var(--color-dark-muted);

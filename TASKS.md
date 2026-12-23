@@ -40,3 +40,33 @@ Status vocabulary: TODO / IN PROGRESS / BLOCKED / READY FOR REVIEW / APPROVED / 
 - Last full regression: 47/47 tests passed, three suites, before NYX-233.
 - NYX-232 focused work-strip/order test passed; production build compiled.
 - No rendered browser pass or deployment is claimed. Keep visual gaps visible rather than marking the entire revamp complete.
+
+## Q009 · Machine-readable portfolio reference on Team
+
+- **In progress.** Add Huzaifa Faran's official portfolio to the existing Team profile as page-specific Person metadata. Keep the Team interface unchanged. Acceptance requires the exact URL in live structured data, absence from rendered Team links, and a successful build.
+
+- **Verified live.** Production deployment dpl_AT1NFXRqNUnKFqrY69qG5ct4Esda serves the Person reference at https://nyrix.co/company/team. The profile continues to render the bio and LinkedIn link and the portfolio URL appears in JSON-LD only.
+
+## Q010 · Office location in the shared footer
+
+- **In progress.** Add the existing public Karachi office address and a directions link to the shared footer. Check layout and link on desktop and mobile, then verify the live site.
+
+- **Verified live.** The shared footer shows the Karachi office address and links to the Kickstart Johar pin. Vercel deployment dpl_7NwSo2Yu3qGiaAvCLUNTxDeLqpkR was promoted and verified across all 29 canonical routes.
+
+## Q011 · Gerry’s dnata POC label
+
+- **In progress.** Change the Gerry’s dnata status to POC on the homepage, case-study listing, and detail page. Verify the public pages after deployment.
+
+- **Verified live.** Vercel deployment dpl_8NssabUqtuf6TvUvsfjXQNq96sWx shows POC on the homepage work card, case-study listing, and Gerry’s dnata detail page. Chrome verified the three surfaces at 320, 375, 414, 768, and 1440 pixels and followed both in-site links.
+
+## Q012 · Restore NyrixGPT
+
+- **In progress.** Diagnose the production chat failure, restore working replies, and verify through the live widget.
+
+- **Verified live.** The config endpoint reported enabled. The desktop homepage widget and a two-turn mobile conversation on the Gerry’s dnata page returned complete replies. The reported interruption did not reproduce.
+
+## Q013 · Sync the Nyrix source to GitHub
+
+- **In progress.** Commit the pending site changes and push to the tracked enterprise branch. Check pending asset deletions against the production snapshot before staging.
+
+- **Ready for GitHub.** The changed runtime files match the verified production snapshot. Both focused regression tests passed. All 20 production images are retained in the commit.

@@ -607,3 +607,52 @@ User asked lead to check whether the junior is awaiting permission. Lead re-read
 ### Queue Status: 100% COMPLETE
 All tasks from Q001 through Q008 in `TASKS.md` are fully implemented, verified, and APPROVED.
 
+
+### Task Assignment: Q009 — Team portfolio identity
+
+- Lead owns app integration, task logs, checks, and Vercel release. The isolated clone tracks the enterprise release branch.
+- Review collaborator is read-only. Check the enterprise release evidence and propose a direct live verification for structured data and existing Team links. Acceptance is evidence-based deployment checks with no source changes, no browser or deployment actions and no private credentials.
+
+### Lead Developer Review: Q009
+
+- The release reviewer confirmed production already contained the distinctive enterprise-branch changes. Build and three focused Team tests passed. The local static output matched the live baseline main content across all 29 canonical routes after excluding the added JSON-LD.
+- The staged Vercel candidate passed source and canonical checks before promotion. The live domain served deployment dpl_AT1NFXRqNUnKFqrY69qG5ct4Esda. Raw HTML and the selected profile were verified in production. Source changes are in the isolated local branch.
+
+### Task Assignment: Q010 — Footer office location
+
+- Lead owns the shared footer, regression checks, integration and release.
+- Read-only collaborator owns independent production baseline and address/link corroboration. Verify public sources and identify release drift risks. No edits, deploys or browser takeover.
+
+### Lead Developer Review: Q010
+
+- Public address corroborated by the live NYRIX privacy notice, NYRIX recruiting post, Kickstart and the owner. The official venue Directions link redirects to the Kickstart Johar pin.
+- The footer regression passed after implementation, and production build passed. The full suite has the same 27 failures as the baseline. Chromium checked the shared footer at 320, 375, 414, 768 and 1440 px.
+- The isolated release preserved existing Team metadata and matched pre-release main content, canonicals and structured data on 29 routes. The promoted domain serves the office address and external Maps link on all 29 routes.
+
+### Task Assignment: Q011 — Gerry’s dnata POC label
+
+- Lead owns case-study copy, the isolated production build, and release.
+- Read-only reviewer owns independent release-baseline and rendering-path checks. Confirm the three label surfaces and identify any case-specific behavior tied to the status. Verification is based on source and live page evidence. No edits or deployment.
+
+### Lead Developer Review: Q011
+
+- The reviewer confirmed the shared label surfaces and the private-bank-specific branch. The existing status treatment renders POC, and the description identifies the work as an AI proof of concept.
+- Local and Vercel builds passed. Compared the new build with all 29 canonical production pages before promotion and verified the published deployment after promotion. Chrome checked all three surfaces at five viewport widths. Source and generated knowledge changes are present in the local checkout.
+
+### Task Assignment: Q012 — NyrixGPT availability
+
+- Lead owns browser reproduction, production configuration, changes, and release.
+- Read-only reviewer owns independent analysis of request validation and likely backend failure paths. Report evidence without editing files, accessing credentials, writing data, or deploying.
+
+### Lead Developer Review: Q012
+
+- Independent review confirmed that readiness alone is insufficient and identified response stages. Browser checks exercised the actual production request path and verified three completed replies. No production configuration change was needed.
+
+### Task Assignment: Q013 — GitHub source sync
+
+- Lead owns staging, acceptance checks, and the GitHub push.
+- Read-only reviewer owns independent comparison of pending asset deletions with the public site and source references. No file edits, commits, pushes, or deployments.
+
+### Lead Developer Review: Q013
+
+- Compared the tracked site files with the verified production source. Staged the pending source, tests, and delivery notes. Kept the 20 images from the release in Git because seven are still referenced by the site. The pending deletions remain in the local checkout. The portfolio identity and footer checks passed.

@@ -44,13 +44,15 @@ export default function Footer() {
           ))}
         </div>
         <div className="footer-contact">
-          <p>
-            Have a question?{" "}
-            <a href="mailto:hello@nyrix.co">
-              hello@nyrix.co{" "}
-              <ArrowUpRight size={12} style={{ display: "inline" }} />
-            </a>
-          </p>
+          <div className="footer-contact-details">
+            <p>
+              Have a question?{" "}
+              <a href="mailto:hello@nyrix.co">
+                hello@nyrix.co{" "}
+                <ArrowUpRight size={12} style={{ display: "inline" }} />
+              </a>
+            </p>
+          </div>
           <div className="footer-social">
             <a
               href="https://www.linkedin.com/company/nyrixai"

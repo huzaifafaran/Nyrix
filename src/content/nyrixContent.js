@@ -17,6 +17,7 @@ export const team = [
     role: "Co-founder & Solutions Architect",
     photo: "/people/huzaifa-faran-2026.jpeg",
     profileUrl: "https://pk.linkedin.com/in/huzaifa-faran",
+    portfolioUrl: "https://huzaifafaran.nyrix.co/",
     bio: "Builds scalable AI solutions that turn business problems into real-world impact and hosts The Next Question.",
   },
   {

@@ -1,6 +1,6 @@
 import React from 'react';
 import '@testing-library/jest-dom';
-import { render, screen, within, fireEvent } from '@testing-library/react';
+import { render, screen, within, fireEvent, waitFor } from '@testing-library/react';
 import { MemoryRouter } from 'react-router-dom';
 import App from './App';
 
@@ -57,6 +57,24 @@ it('includes both shelved products in the product directory', () => {
   visit('/products');
   expect(main().getAllByText('Shelved')).toHaveLength(2);
   expect(main().getByRole('link', { name: /^Explore Veeko/ })).toHaveAttribute('href', '/products/veeko');
+});
+
+it('publishes the team member’s portfolio as an identity reference without a clickable link', async () => {
+  const portfolioUrl = 'https://huzaifafaran.nyrix.co/';
+  visit('/company/team');
+  await main().findByRole('heading', { level: 1, name: 'Our team' });
+  const scripts = [...document.querySelectorAll('script[type="application/ld+json"]')];
+  const person = scripts.map(script => JSON.parse(script.textContent))
+    .find(item => item['@type'] === 'Person' && item.name === 'Huzaifa Faran');
+  expect(person).toMatchObject({
+    '@id': portfolioUrl + '#person',
+    jobTitle: 'Co-founder & Solutions Architect',
+    sameAs: expect.arrayContaining([portfolioUrl]),
+  });
+
+  fireEvent.click(main().getByRole('tab', { name: 'View profile for Huzaifa Faran' }));
+  await waitFor(() => expect(main().getByRole('link', { name: 'LinkedIn profile' })).toHaveAttribute('href', 'https://pk.linkedin.com/in/huzaifa-faran'));
+  expect(document.querySelector('a[href="' + portfolioUrl + '"]')).toBeNull();
 });
 
 it('renders all confirmed team names and their exact roles', () => {

@@ -260,6 +260,23 @@ export function TeamPage() {
       >
         The people behind our products, architecture and client work.
       </Intro>
+      {team.filter(member => member.portfolioUrl).map(member => {
+        const identity = {
+          "@context": "https://schema.org",
+          "@type": "Person",
+          "@id": new URL("#person", member.portfolioUrl).href,
+          name: member.name,
+          jobTitle: member.role,
+          sameAs: [member.portfolioUrl, member.profileUrl].filter(Boolean),
+        };
+        return (
+          <script
+            key={identity["@id"]}
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(identity).replace(/</g, "\\u003c") }}
+          />
+        );
+      })}
       <TeamShowcase showViewAll={false} isFullPage={true} />
       <ContactPrompt title="Start a conversation with our team." />
     </div>

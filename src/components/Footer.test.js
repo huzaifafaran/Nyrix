@@ -19,3 +19,12 @@ it("keeps the complete directory beneath the new artwork without the old video",
   expect(container.querySelector("video")).toBeNull();
   expect(container.querySelector(".footer-background")).toBeNull();
 });
+
+it("keeps the contact email without the office directions in the footer", () => {
+  const { container } = render(<MemoryRouter><Footer /></MemoryRouter>);
+  const footer = within(container.querySelector("footer"));
+  const email = footer.getByRole("link", { name: /hello@nyrix.co/ });
+  expect(email.getAttribute("href")).toBe("mailto:hello@nyrix.co");
+  expect(footer.queryByText(/Office|Kickstart/)).toBeNull();
+  expect(container.querySelector('footer a[href="https://maps.app.goo.gl/HVSg1zivvC2Ptgs19"]')).toBeNull();
+});
