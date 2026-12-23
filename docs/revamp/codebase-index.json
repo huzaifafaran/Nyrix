@@ -1,0 +1,1468 @@
+{
+  "generated_date": "2026-10-17",
+  "method": "Static filesystem/import inspection; no module execution, runtime crawl, or vector index.",
+  "source_file_count": 62,
+  "source_lines": 10799,
+  "routes": [
+    {
+      "path": "/",
+      "line": 103,
+      "components": [
+        "EnterpriseHome"
+      ]
+    },
+    {
+      "path": "/company",
+      "line": 104,
+      "components": [
+        "CompanyPage"
+      ]
+    },
+    {
+      "path": "/company/team",
+      "line": 105,
+      "components": [
+        "TeamPage"
+      ]
+    },
+    {
+      "path": "/company/advisors",
+      "line": 106,
+      "components": [
+        "AdvisorsPage"
+      ]
+    },
+    {
+      "path": "/solutions",
+      "line": 107,
+      "components": [
+        "SolutionsPage"
+      ]
+    },
+    {
+      "path": "/products",
+      "line": 108,
+      "components": [
+        "ProductsPage"
+      ]
+    },
+    {
+      "path": "/products/:slug",
+      "line": 109,
+      "components": [
+        "ProductPage"
+      ]
+    },
+    {
+      "path": "/case-studies",
+      "line": 110,
+      "components": [
+        "WorkPage"
+      ]
+    },
+    {
+      "path": "/resources",
+      "line": 111,
+      "components": [
+        "ResourcesPage"
+      ]
+    },
+    {
+      "path": "/resources/articles",
+      "line": 112,
+      "components": [
+        "ArticlesPage"
+      ]
+    },
+    {
+      "path": "/resources/podcasts",
+      "line": 113,
+      "components": [
+        "PodcastsPage"
+      ]
+    },
+    {
+      "path": "/contact",
+      "line": 114,
+      "components": [
+        "ContactPage"
+      ]
+    },
+    {
+      "path": "/agents",
+      "line": 115,
+      "components": [
+        "Legacy",
+        "AgentsGallery"
+      ]
+    },
+    {
+      "path": "/ai-mvp-development",
+      "line": 123,
+      "components": [
+        "Legacy",
+        "AiMvpDevelopment"
+      ]
+    },
+    {
+      "path": "/ai-enablement-advisory",
+      "line": 131,
+      "components": [
+        "Legacy",
+        "AiEnablementAdvisory"
+      ]
+    },
+    {
+      "path": "/business-transformation",
+      "line": 139,
+      "components": [
+        "Legacy",
+        "BusinessTransformation"
+      ]
+    },
+    {
+      "path": "/ai-strategy-governance",
+      "line": 147,
+      "components": [
+        "Legacy",
+        "AiStrategyGovernance"
+      ]
+    },
+    {
+      "path": "/privacy-policy",
+      "line": 155,
+      "components": [
+        "Legacy",
+        "PrivacyPolicy"
+      ]
+    },
+    {
+      "path": "/case-studies/cleanroom-ems",
+      "line": 163,
+      "components": [
+        "Legacy",
+        "CaseStudyEMS"
+      ]
+    },
+    {
+      "path": "/case-studies/teachmeback",
+      "line": 171,
+      "components": [
+        "Legacy",
+        "CaseStudyTeachMeBack"
+      ]
+    },
+    {
+      "path": "*",
+      "line": 179,
+      "components": [
+        "NotFoundPage"
+      ]
+    }
+  ],
+  "agent_catalog": {
+    "entries": 46,
+    "categories": {
+      "Personal Assistant": 2,
+      "Marketing": 7,
+      "Analytics": 8,
+      "Research": 5,
+      "Security": 3,
+      "Healthcare": 2,
+      "Communication": 4,
+      "Sales": 2,
+      "Document Processing": 1,
+      "Business Development": 1,
+      "Legal & Compliance": 1,
+      "Finance": 2,
+      "Health": 1,
+      "Travel": 1,
+      "Fashion": 1,
+      "Creative": 1,
+      "Human Resources": 3,
+      "Automation": 1
+    }
+  },
+  "source_files": [
+    {
+      "path": "src/App.css",
+      "lines": 20,
+      "bytes": 509,
+      "imports": [],
+      "dynamic_imports": [],
+      "local_dependencies": [],
+      "section_ids": [],
+      "motion_elements": 0,
+      "reachable_from_entry_via_static_imports": true
+    },
+    {
+      "path": "src/App.js",
+      "lines": 187,
+      "bytes": 6377,
+      "imports": [
+        "react",
+        "react-router-dom",
+        "framer-motion",
+        "./components/Header",
+        "./components/Footer",
+        "./components/ScrollToTop",
+        "./components/EnterpriseHome",
+        "./components/EnterprisePages",
+        "./App.css",
+        "./components/enterprise.css"
+      ],
+      "dynamic_imports": [
+        "./components/AgentsGallery",
+        "./components/AiMvpDevelopment",
+        "./components/AiEnablementAdvisory",
+        "./components/BusinessTransformation",
+        "./components/AiStrategyGovernance",
+        "./components/PrivacyPolicy",
+        "./components/CaseStudyEMS",
+        "./components/CaseStudyTeachMeBack"
+      ],
+      "local_dependencies": [
+        "src/components/Header.js",
+        "src/components/Footer.js",
+        "src/components/ScrollToTop.js",
+        "src/components/EnterpriseHome.js",
+        "src/components/EnterprisePages.js",
+        "src/App.css",
+        "src/components/enterprise.css",
+        "src/components/AgentsGallery.js",
+        "src/components/AiMvpDevelopment.js",
+        "src/components/AiEnablementAdvisory.js",
+        "src/components/BusinessTransformation.js",
+        "src/components/AiStrategyGovernance.js",
+        "src/components/PrivacyPolicy.js",
+        "src/components/CaseStudyEMS.js",
+        "src/components/CaseStudyTeachMeBack.js"
+      ],
+      "section_ids": [],
+      "motion_elements": 0,
+      "reachable_from_entry_via_static_imports": true
+    },
+    {
+      "path": "src/components/About.css",
+      "lines": 1,
+      "bytes": 28,
+      "imports": [],
+      "dynamic_imports": [],
+      "local_dependencies": [],
+      "section_ids": [],
+      "motion_elements": 0,
+      "reachable_from_entry_via_static_imports": false
+    },
+    {
+      "path": "src/components/About.js",
+      "lines": 140,
+      "bytes": 5518,
+      "imports": [
+        "react",
+        "framer-motion",
+        "react-intersection-observer",
+        "lucide-react",
+        "./About.css"
+      ],
+      "dynamic_imports": [],
+      "local_dependencies": [
+        "src/components/About.css"
+      ],
+      "section_ids": [
+        "about"
+      ],
+      "motion_elements": 4,
+      "reachable_from_entry_via_static_imports": false
+    },
+    {
+      "path": "src/components/Agents.css",
+      "lines": 1,
+      "bytes": 72,
+      "imports": [],
+      "dynamic_imports": [],
+      "local_dependencies": [],
+      "section_ids": [],
+      "motion_elements": 0,
+      "reachable_from_entry_via_static_imports": false
+    },
+    {
+      "path": "src/components/Agents.js",
+      "lines": 254,
+      "bytes": 13325,
+      "imports": [
+        "react",
+        "framer-motion",
+        "react-intersection-observer",
+        "lucide-react",
+        "./Agents.css"
+      ],
+      "dynamic_imports": [],
+      "local_dependencies": [
+        "src/components/Agents.css"
+      ],
+      "section_ids": [
+        "agents"
+      ],
+      "motion_elements": 4,
+      "reachable_from_entry_via_static_imports": false
+    },
+    {
+      "path": "src/components/agentsData.js",
+      "lines": 971,
+      "bytes": 61320,
+      "imports": [
+        "lucide-react"
+      ],
+      "dynamic_imports": [],
+      "local_dependencies": [],
+      "section_ids": [],
+      "motion_elements": 0,
+      "reachable_from_entry_via_static_imports": true
+    },
+    {
+      "path": "src/components/AgentsGallery.css",
+      "lines": 310,
+      "bytes": 6586,
+      "imports": [],
+      "dynamic_imports": [],
+      "local_dependencies": [],
+      "section_ids": [],
+      "motion_elements": 0,
+      "reachable_from_entry_via_static_imports": true
+    },
+    {
+      "path": "src/components/AgentsGallery.js",
+      "lines": 236,
+      "bytes": 8103,
+      "imports": [
+        "react",
+        "lucide-react",
+        "framer-motion",
+        "./AgentsGallery.css",
+        "./agentsData"
+      ],
+      "dynamic_imports": [],
+      "local_dependencies": [
+        "src/components/AgentsGallery.css",
+        "src/components/agentsData.js"
+      ],
+      "section_ids": [],
+      "motion_elements": 0,
+      "reachable_from_entry_via_static_imports": true
+    },
+    {
+      "path": "src/components/AiEnablementAdvisory.js",
+      "lines": 25,
+      "bytes": 1403,
+      "imports": [
+        "react",
+        "./ServiceDetail"
+      ],
+      "dynamic_imports": [],
+      "local_dependencies": [
+        "src/components/ServiceDetail.js"
+      ],
+      "section_ids": [],
+      "motion_elements": 0,
+      "reachable_from_entry_via_static_imports": true
+    },
+    {
+      "path": "src/components/AiMvpDevelopment.js",
+      "lines": 25,
+      "bytes": 1389,
+      "imports": [
+        "react",
+        "./ServiceDetail"
+      ],
+      "dynamic_imports": [],
+      "local_dependencies": [
+        "src/components/ServiceDetail.js"
+      ],
+      "section_ids": [],
+      "motion_elements": 0,
+      "reachable_from_entry_via_static_imports": true
+    },
+    {
+      "path": "src/components/AiStrategyGovernance.js",
+      "lines": 25,
+      "bytes": 1329,
+      "imports": [
+        "react",
+        "./ServiceDetail"
+      ],
+      "dynamic_imports": [],
+      "local_dependencies": [
+        "src/components/ServiceDetail.js"
+      ],
+      "section_ids": [],
+      "motion_elements": 0,
+      "reachable_from_entry_via_static_imports": true
+    },
+    {
+      "path": "src/components/BusinessTransformation.js",
+      "lines": 25,
+      "bytes": 1365,
+      "imports": [
+        "react",
+        "./ServiceDetail"
+      ],
+      "dynamic_imports": [],
+      "local_dependencies": [
+        "src/components/ServiceDetail.js"
+      ],
+      "section_ids": [],
+      "motion_elements": 0,
+      "reachable_from_entry_via_static_imports": true
+    },
+    {
+      "path": "src/components/CaseStudies.js",
+      "lines": 123,
+      "bytes": 5465,
+      "imports": [
+        "react",
+        "framer-motion",
+        "react-intersection-observer",
+        "react-router-dom",
+        "lucide-react"
+      ],
+      "dynamic_imports": [],
+      "local_dependencies": [],
+      "section_ids": [
+        "case-studies"
+      ],
+      "motion_elements": 2,
+      "reachable_from_entry_via_static_imports": false
+    },
+    {
+      "path": "src/components/CaseStudyDetail.css",
+      "lines": 198,
+      "bytes": 4274,
+      "imports": [],
+      "dynamic_imports": [],
+      "local_dependencies": [],
+      "section_ids": [],
+      "motion_elements": 0,
+      "reachable_from_entry_via_static_imports": true
+    },
+    {
+      "path": "src/components/CaseStudyDetail.js",
+      "lines": 129,
+      "bytes": 4564,
+      "imports": [
+        "react",
+        "react-router-dom",
+        "../content/nyrixContent",
+        "./CaseStudyDetail.css"
+      ],
+      "dynamic_imports": [],
+      "local_dependencies": [
+        "src/content/nyrixContent.js",
+        "src/components/CaseStudyDetail.css"
+      ],
+      "section_ids": [],
+      "motion_elements": 0,
+      "reachable_from_entry_via_static_imports": true
+    },
+    {
+      "path": "src/components/CaseStudyEMS.js",
+      "lines": 6,
+      "bytes": 171,
+      "imports": [
+        "react",
+        "./CaseStudyDetail"
+      ],
+      "dynamic_imports": [],
+      "local_dependencies": [
+        "src/components/CaseStudyDetail.js"
+      ],
+      "section_ids": [],
+      "motion_elements": 0,
+      "reachable_from_entry_via_static_imports": true
+    },
+    {
+      "path": "src/components/CaseStudyTeachMeBack.js",
+      "lines": 6,
+      "bytes": 177,
+      "imports": [
+        "react",
+        "./CaseStudyDetail"
+      ],
+      "dynamic_imports": [],
+      "local_dependencies": [
+        "src/components/CaseStudyDetail.js"
+      ],
+      "section_ids": [],
+      "motion_elements": 0,
+      "reachable_from_entry_via_static_imports": true
+    },
+    {
+      "path": "src/components/Contact.css",
+      "lines": 1,
+      "bytes": 43,
+      "imports": [],
+      "dynamic_imports": [],
+      "local_dependencies": [],
+      "section_ids": [],
+      "motion_elements": 0,
+      "reachable_from_entry_via_static_imports": false
+    },
+    {
+      "path": "src/components/Contact.js",
+      "lines": 82,
+      "bytes": 3797,
+      "imports": [
+        "react",
+        "framer-motion",
+        "react-intersection-observer",
+        "lucide-react",
+        "./Contact.css"
+      ],
+      "dynamic_imports": [],
+      "local_dependencies": [
+        "src/components/Contact.css"
+      ],
+      "section_ids": [
+        "contact"
+      ],
+      "motion_elements": 2,
+      "reachable_from_entry_via_static_imports": false
+    },
+    {
+      "path": "src/components/enterprise.css",
+      "lines": 1806,
+      "bytes": 38071,
+      "imports": [],
+      "dynamic_imports": [],
+      "local_dependencies": [],
+      "section_ids": [],
+      "motion_elements": 0,
+      "reachable_from_entry_via_static_imports": true
+    },
+    {
+      "path": "src/components/EnterpriseHome.js",
+      "lines": 257,
+      "bytes": 9547,
+      "imports": [
+        "react",
+        "react-router-dom",
+        "./HeroRibbon",
+        "./TeamShowcase",
+        "./reactbits/BlurText",
+        "./reactbits/SpotlightCard",
+        "lucide-react",
+        "../content/nyrixContent"
+      ],
+      "dynamic_imports": [],
+      "local_dependencies": [
+        "src/components/HeroRibbon.js",
+        "src/components/TeamShowcase.js",
+        "src/components/reactbits/BlurText.js",
+        "src/components/reactbits/SpotlightCard.js",
+        "src/content/nyrixContent.js"
+      ],
+      "section_ids": [],
+      "motion_elements": 0,
+      "reachable_from_entry_via_static_imports": true
+    },
+    {
+      "path": "src/components/EnterpriseIcons.js",
+      "lines": 125,
+      "bytes": 3732,
+      "imports": [
+        "react"
+      ],
+      "dynamic_imports": [],
+      "local_dependencies": [],
+      "section_ids": [],
+      "motion_elements": 0,
+      "reachable_from_entry_via_static_imports": true
+    },
+    {
+      "path": "src/components/EnterprisePages.css",
+      "lines": 778,
+      "bytes": 16216,
+      "imports": [],
+      "dynamic_imports": [],
+      "local_dependencies": [],
+      "section_ids": [],
+      "motion_elements": 0,
+      "reachable_from_entry_via_static_imports": true
+    },
+    {
+      "path": "src/components/EnterprisePages.js",
+      "lines": 748,
+      "bytes": 27239,
+      "imports": [
+        "react",
+        "react-router-dom",
+        "../content/nyrixContent",
+        "./EnterprisePages.css",
+        "./EnterpriseIcons",
+        "./TeamShowcase"
+      ],
+      "dynamic_imports": [],
+      "local_dependencies": [
+        "src/content/nyrixContent.js",
+        "src/components/EnterprisePages.css",
+        "src/components/EnterpriseIcons.js",
+        "src/components/TeamShowcase.js"
+      ],
+      "section_ids": [],
+      "motion_elements": 0,
+      "reachable_from_entry_via_static_imports": true
+    },
+    {
+      "path": "src/components/Footer.css",
+      "lines": 1,
+      "bytes": 54,
+      "imports": [],
+      "dynamic_imports": [],
+      "local_dependencies": [],
+      "section_ids": [],
+      "motion_elements": 0,
+      "reachable_from_entry_via_static_imports": false
+    },
+    {
+      "path": "src/components/Footer.js",
+      "lines": 114,
+      "bytes": 3468,
+      "imports": [
+        "react",
+        "react-router-dom",
+        "lucide-react",
+        "./FooterBackground"
+      ],
+      "dynamic_imports": [],
+      "local_dependencies": [
+        "src/components/FooterBackground.js"
+      ],
+      "section_ids": [],
+      "motion_elements": 0,
+      "reachable_from_entry_via_static_imports": true
+    },
+    {
+      "path": "src/components/FooterBackground.css",
+      "lines": 10,
+      "bytes": 258,
+      "imports": [],
+      "dynamic_imports": [],
+      "local_dependencies": [],
+      "section_ids": [],
+      "motion_elements": 0,
+      "reachable_from_entry_via_static_imports": true
+    },
+    {
+      "path": "src/components/FooterBackground.js",
+      "lines": 84,
+      "bytes": 2691,
+      "imports": [
+        "react",
+        "./FooterBackground.css"
+      ],
+      "dynamic_imports": [],
+      "local_dependencies": [
+        "src/components/FooterBackground.css"
+      ],
+      "section_ids": [],
+      "motion_elements": 0,
+      "reachable_from_entry_via_static_imports": true
+    },
+    {
+      "path": "src/components/FooterBackground.test.js",
+      "lines": 160,
+      "bytes": 4842,
+      "imports": [
+        "react",
+        "@testing-library/react",
+        "./FooterBackground"
+      ],
+      "dynamic_imports": [],
+      "local_dependencies": [
+        "src/components/FooterBackground.js"
+      ],
+      "section_ids": [],
+      "motion_elements": 0,
+      "reachable_from_entry_via_static_imports": false
+    },
+    {
+      "path": "src/components/Header.css",
+      "lines": 1,
+      "bytes": 58,
+      "imports": [],
+      "dynamic_imports": [],
+      "local_dependencies": [],
+      "section_ids": [],
+      "motion_elements": 0,
+      "reachable_from_entry_via_static_imports": false
+    },
+    {
+      "path": "src/components/Header.js",
+      "lines": 96,
+      "bytes": 3172,
+      "imports": [
+        "react",
+        "react-router-dom",
+        "lucide-react"
+      ],
+      "dynamic_imports": [],
+      "local_dependencies": [],
+      "section_ids": [],
+      "motion_elements": 0,
+      "reachable_from_entry_via_static_imports": true
+    },
+    {
+      "path": "src/components/Hero.css",
+      "lines": 1,
+      "bytes": 56,
+      "imports": [],
+      "dynamic_imports": [],
+      "local_dependencies": [],
+      "section_ids": [],
+      "motion_elements": 0,
+      "reachable_from_entry_via_static_imports": false
+    },
+    {
+      "path": "src/components/Hero.js",
+      "lines": 80,
+      "bytes": 3550,
+      "imports": [
+        "react",
+        "framer-motion",
+        "lucide-react",
+        "./Hero.css"
+      ],
+      "dynamic_imports": [],
+      "local_dependencies": [
+        "src/components/Hero.css"
+      ],
+      "section_ids": [],
+      "motion_elements": 1,
+      "reachable_from_entry_via_static_imports": false
+    },
+    {
+      "path": "src/components/HeroRibbon.css",
+      "lines": 403,
+      "bytes": 9266,
+      "imports": [],
+      "dynamic_imports": [],
+      "local_dependencies": [],
+      "section_ids": [],
+      "motion_elements": 0,
+      "reachable_from_entry_via_static_imports": true
+    },
+    {
+      "path": "src/components/HeroRibbon.js",
+      "lines": 202,
+      "bytes": 7370,
+      "imports": [
+        "react",
+        "./HeroRibbon.css"
+      ],
+      "dynamic_imports": [],
+      "local_dependencies": [
+        "src/components/HeroRibbon.css"
+      ],
+      "section_ids": [],
+      "motion_elements": 0,
+      "reachable_from_entry_via_static_imports": true
+    },
+    {
+      "path": "src/components/Kinlu.css",
+      "lines": 1,
+      "bytes": 36,
+      "imports": [],
+      "dynamic_imports": [],
+      "local_dependencies": [],
+      "section_ids": [],
+      "motion_elements": 0,
+      "reachable_from_entry_via_static_imports": false
+    },
+    {
+      "path": "src/components/Kinlu.js",
+      "lines": 94,
+      "bytes": 3931,
+      "imports": [
+        "react",
+        "framer-motion",
+        "lucide-react",
+        "./Kinlu.css"
+      ],
+      "dynamic_imports": [],
+      "local_dependencies": [
+        "src/components/Kinlu.css"
+      ],
+      "section_ids": [
+        "kinlu"
+      ],
+      "motion_elements": 3,
+      "reachable_from_entry_via_static_imports": false
+    },
+    {
+      "path": "src/components/PrivacyPolicy.css",
+      "lines": 147,
+      "bytes": 2722,
+      "imports": [],
+      "dynamic_imports": [],
+      "local_dependencies": [],
+      "section_ids": [],
+      "motion_elements": 0,
+      "reachable_from_entry_via_static_imports": true
+    },
+    {
+      "path": "src/components/PrivacyPolicy.js",
+      "lines": 126,
+      "bytes": 5631,
+      "imports": [
+        "react",
+        "framer-motion",
+        "lucide-react",
+        "react-router-dom",
+        "./PrivacyPolicy.css"
+      ],
+      "dynamic_imports": [],
+      "local_dependencies": [
+        "src/components/PrivacyPolicy.css"
+      ],
+      "section_ids": [],
+      "motion_elements": 2,
+      "reachable_from_entry_via_static_imports": true
+    },
+    {
+      "path": "src/components/Products.css",
+      "lines": 1,
+      "bytes": 31,
+      "imports": [],
+      "dynamic_imports": [],
+      "local_dependencies": [],
+      "section_ids": [],
+      "motion_elements": 0,
+      "reachable_from_entry_via_static_imports": false
+    },
+    {
+      "path": "src/components/Products.js",
+      "lines": 305,
+      "bytes": 14392,
+      "imports": [
+        "react",
+        "framer-motion",
+        "lucide-react",
+        "./Products.css"
+      ],
+      "dynamic_imports": [],
+      "local_dependencies": [
+        "src/components/Products.css"
+      ],
+      "section_ids": [
+        "products"
+      ],
+      "motion_elements": 4,
+      "reachable_from_entry_via_static_imports": false
+    },
+    {
+      "path": "src/components/reactbits/BlurText.js",
+      "lines": 54,
+      "bytes": 1806,
+      "imports": [
+        "react",
+        "framer-motion",
+        "./reactbits.css"
+      ],
+      "dynamic_imports": [],
+      "local_dependencies": [
+        "src/components/reactbits/reactbits.css"
+      ],
+      "section_ids": [],
+      "motion_elements": 1,
+      "reachable_from_entry_via_static_imports": true
+    },
+    {
+      "path": "src/components/reactbits/LICENSE.react-bits.txt",
+      "lines": 25,
+      "bytes": 1303,
+      "imports": [],
+      "dynamic_imports": [],
+      "local_dependencies": [],
+      "section_ids": [],
+      "motion_elements": 0,
+      "reachable_from_entry_via_static_imports": false
+    },
+    {
+      "path": "src/components/reactbits/reactbits.css",
+      "lines": 67,
+      "bytes": 1369,
+      "imports": [],
+      "dynamic_imports": [],
+      "local_dependencies": [],
+      "section_ids": [],
+      "motion_elements": 0,
+      "reachable_from_entry_via_static_imports": true
+    },
+    {
+      "path": "src/components/reactbits/SpotlightCard.js",
+      "lines": 29,
+      "bytes": 993,
+      "imports": [
+        "react",
+        "./reactbits.css"
+      ],
+      "dynamic_imports": [],
+      "local_dependencies": [
+        "src/components/reactbits/reactbits.css"
+      ],
+      "section_ids": [],
+      "motion_elements": 0,
+      "reachable_from_entry_via_static_imports": true
+    },
+    {
+      "path": "src/components/reactbits/upstream/SpotlightCard.css",
+      "lines": 51,
+      "bytes": 980,
+      "imports": [],
+      "dynamic_imports": [],
+      "local_dependencies": [],
+      "section_ids": [],
+      "motion_elements": 0,
+      "reachable_from_entry_via_static_imports": false
+    },
+    {
+      "path": "src/components/reactbits/upstream/SpotlightCard.jsx",
+      "lines": 288,
+      "bytes": 10294,
+      "imports": [],
+      "dynamic_imports": [],
+      "local_dependencies": [],
+      "section_ids": [],
+      "motion_elements": 0,
+      "reachable_from_entry_via_static_imports": false
+    },
+    {
+      "path": "src/components/ScrollToTop.js",
+      "lines": 32,
+      "bytes": 1046,
+      "imports": [
+        "react",
+        "react-router-dom"
+      ],
+      "dynamic_imports": [],
+      "local_dependencies": [],
+      "section_ids": [],
+      "motion_elements": 0,
+      "reachable_from_entry_via_static_imports": true
+    },
+    {
+      "path": "src/components/ServiceDetail.js",
+      "lines": 69,
+      "bytes": 2675,
+      "imports": [
+        "react",
+        "react-router-dom",
+        "lucide-react",
+        "./ServicePage.css"
+      ],
+      "dynamic_imports": [],
+      "local_dependencies": [
+        "src/components/ServicePage.css"
+      ],
+      "section_ids": [],
+      "motion_elements": 0,
+      "reachable_from_entry_via_static_imports": true
+    },
+    {
+      "path": "src/components/ServicePage.css",
+      "lines": 239,
+      "bytes": 9548,
+      "imports": [],
+      "dynamic_imports": [],
+      "local_dependencies": [],
+      "section_ids": [],
+      "motion_elements": 0,
+      "reachable_from_entry_via_static_imports": true
+    },
+    {
+      "path": "src/components/Services.css",
+      "lines": 1,
+      "bytes": 60,
+      "imports": [],
+      "dynamic_imports": [],
+      "local_dependencies": [],
+      "section_ids": [],
+      "motion_elements": 0,
+      "reachable_from_entry_via_static_imports": false
+    },
+    {
+      "path": "src/components/Services.js",
+      "lines": 114,
+      "bytes": 4930,
+      "imports": [
+        "react",
+        "framer-motion",
+        "react-intersection-observer",
+        "react-router-dom",
+        "lucide-react"
+      ],
+      "dynamic_imports": [],
+      "local_dependencies": [],
+      "section_ids": [
+        "services"
+      ],
+      "motion_elements": 2,
+      "reachable_from_entry_via_static_imports": false
+    },
+    {
+      "path": "src/components/TeamShowcase.css",
+      "lines": 390,
+      "bytes": 7534,
+      "imports": [],
+      "dynamic_imports": [],
+      "local_dependencies": [],
+      "section_ids": [],
+      "motion_elements": 0,
+      "reachable_from_entry_via_static_imports": true
+    },
+    {
+      "path": "src/components/TeamShowcase.js",
+      "lines": 212,
+      "bytes": 8022,
+      "imports": [
+        "react",
+        "react-router-dom",
+        "lucide-react",
+        "framer-motion",
+        "../content/nyrixContent",
+        "./TeamShowcase.css"
+      ],
+      "dynamic_imports": [],
+      "local_dependencies": [
+        "src/content/nyrixContent.js",
+        "src/components/TeamShowcase.css"
+      ],
+      "section_ids": [],
+      "motion_elements": 3,
+      "reachable_from_entry_via_static_imports": true
+    },
+    {
+      "path": "src/content/enterprise.js",
+      "lines": 323,
+      "bytes": 14965,
+      "imports": [],
+      "dynamic_imports": [],
+      "local_dependencies": [],
+      "section_ids": [],
+      "motion_elements": 0,
+      "reachable_from_entry_via_static_imports": false
+    },
+    {
+      "path": "src/content/nyrixContent.js",
+      "lines": 257,
+      "bytes": 10390,
+      "imports": [],
+      "dynamic_imports": [],
+      "local_dependencies": [],
+      "section_ids": [],
+      "motion_elements": 0,
+      "reachable_from_entry_via_static_imports": true
+    },
+    {
+      "path": "src/enterprise.test.js",
+      "lines": 214,
+      "bytes": 11714,
+      "imports": [
+        "react",
+        "@testing-library/jest-dom",
+        "@testing-library/react",
+        "react-router-dom",
+        "./App"
+      ],
+      "dynamic_imports": [],
+      "local_dependencies": [
+        "src/App.js"
+      ],
+      "section_ids": [],
+      "motion_elements": 0,
+      "reachable_from_entry_via_static_imports": false
+    },
+    {
+      "path": "src/index.css",
+      "lines": 43,
+      "bytes": 1181,
+      "imports": [],
+      "dynamic_imports": [],
+      "local_dependencies": [],
+      "section_ids": [],
+      "motion_elements": 0,
+      "reachable_from_entry_via_static_imports": true
+    },
+    {
+      "path": "src/index.js",
+      "lines": 14,
+      "bytes": 360,
+      "imports": [
+        "react",
+        "react-dom/client",
+        "./index.css",
+        "./App",
+        "react-router-dom"
+      ],
+      "dynamic_imports": [],
+      "local_dependencies": [
+        "src/index.css",
+        "src/App.js"
+      ],
+      "section_ids": [],
+      "motion_elements": 0,
+      "reachable_from_entry_via_static_imports": true
+    },
+    {
+      "path": "src/replace_calendly.js",
+      "lines": 43,
+      "bytes": 1634,
+      "imports": [],
+      "dynamic_imports": [],
+      "local_dependencies": [],
+      "section_ids": [],
+      "motion_elements": 0,
+      "reachable_from_entry_via_static_imports": false
+    },
+    {
+      "path": "src/replace_veeko.js",
+      "lines": 29,
+      "bytes": 1138,
+      "imports": [],
+      "dynamic_imports": [],
+      "local_dependencies": [],
+      "section_ids": [],
+      "motion_elements": 0,
+      "reachable_from_entry_via_static_imports": false
+    }
+  ],
+  "public_files": [
+    {
+      "path": "public/ad churn agent.jpeg",
+      "bytes": 59232
+    },
+    {
+      "path": "public/ad fatigu agent.jpg",
+      "bytes": 556045
+    },
+    {
+      "path": "public/ai websit analyzer and personalized recommnedation.jpeg",
+      "bytes": 63288
+    },
+    {
+      "path": "public/alex- the diary manager.jpeg",
+      "bytes": 52914
+    },
+    {
+      "path": "public/auto monitoring of url and downtime alert.jpg",
+      "bytes": 565021
+    },
+    {
+      "path": "public/business analyst-lead-gen agent.jpeg",
+      "bytes": 57852
+    },
+    {
+      "path": "public/certiguard-ai.jpeg",
+      "bytes": 111297
+    },
+    {
+      "path": "public/clinicall.jpeg",
+      "bytes": 112882
+    },
+    {
+      "path": "public/cmo.jpg",
+      "bytes": 380811
+    },
+    {
+      "path": "public/crypto-alert.jpeg",
+      "bytes": 62060
+    },
+    {
+      "path": "public/data-query.jpeg",
+      "bytes": 55786
+    },
+    {
+      "path": "public/deep-researcher.jpg",
+      "bytes": 538172
+    },
+    {
+      "path": "public/email auto responder draft.jpeg",
+      "bytes": 44826
+    },
+    {
+      "path": "public/expense tracker.jpeg",
+      "bytes": 57844
+    },
+    {
+      "path": "public/finsense.jpg",
+      "bytes": 431697
+    },
+    {
+      "path": "public/fitness agent.jpeg",
+      "bytes": 58896
+    },
+    {
+      "path": "public/flux1-dev_a-futuristic-neon-poster-in-a-dark (13).jpeg",
+      "bytes": 66946
+    },
+    {
+      "path": "public/followup-genie.jpeg",
+      "bytes": 51184
+    },
+    {
+      "path": "public/gmail auto labeler.jpeg",
+      "bytes": 40530
+    },
+    {
+      "path": "public/growth oracle.jpeg",
+      "bytes": 55598
+    },
+    {
+      "path": "public/index.html",
+      "bytes": 3642
+    },
+    {
+      "path": "public/interview agent fritz.jpeg",
+      "bytes": 52374
+    },
+    {
+      "path": "public/invoice-capture.jpeg",
+      "bytes": 55524
+    },
+    {
+      "path": "public/isthisascam.jpeg",
+      "bytes": 56442
+    },
+    {
+      "path": "public/legal-agent.jpeg",
+      "bytes": 48056
+    },
+    {
+      "path": "public/linkdin-commnts to leads.jpeg",
+      "bytes": 63188
+    },
+    {
+      "path": "public/logo icon no-bg.png",
+      "bytes": 509388
+    },
+    {
+      "path": "public/logo.png",
+      "bytes": 352392
+    },
+    {
+      "path": "public/looks-lab-artistic-style-filter.jpeg",
+      "bytes": 71900
+    },
+    {
+      "path": "public/lookslab virtual-try-on.jpeg",
+      "bytes": 52244
+    },
+    {
+      "path": "public/manifest.json",
+      "bytes": 396
+    },
+    {
+      "path": "public/market-whisperer.jpg",
+      "bytes": 532691
+    },
+    {
+      "path": "public/media/nyrix-clarity-1536.webp",
+      "bytes": 149392
+    },
+    {
+      "path": "public/media/nyrix-clarity-768.webp",
+      "bytes": 49958
+    },
+    {
+      "path": "public/media/nyrix-connected-work-1536.webp",
+      "bytes": 96456
+    },
+    {
+      "path": "public/media/nyrix-connected-work-768.webp",
+      "bytes": 27144
+    },
+    {
+      "path": "public/media/nyrix-footer-poster.webp",
+      "bytes": 8922
+    },
+    {
+      "path": "public/media/nyrix-footer.mp4",
+      "bytes": 1198098
+    },
+    {
+      "path": "public/media/nyrix-violet-ribbon-1900.webp",
+      "bytes": 42978
+    },
+    {
+      "path": "public/media/nyrix-violet-ribbon-950.webp",
+      "bytes": 16812
+    },
+    {
+      "path": "public/media/product-artifex.webp",
+      "bytes": 19832
+    },
+    {
+      "path": "public/media/product-kinlu.webp",
+      "bytes": 39922
+    },
+    {
+      "path": "public/media/product-numaya.webp",
+      "bytes": 56112
+    },
+    {
+      "path": "public/media/product-veeko.webp",
+      "bytes": 27762
+    },
+    {
+      "path": "public/media/service-ai-enablement.webp",
+      "bytes": 39296
+    },
+    {
+      "path": "public/media/service-ai-governance.webp",
+      "bytes": 69384
+    },
+    {
+      "path": "public/media/service-ai-mvp.webp",
+      "bytes": 61324
+    },
+    {
+      "path": "public/media/service-business-transformation.webp",
+      "bytes": 38776
+    },
+    {
+      "path": "public/media/work-cleanroom.webp",
+      "bytes": 51762
+    },
+    {
+      "path": "public/media/work-teachmeback.webp",
+      "bytes": 37290
+    },
+    {
+      "path": "public/n8n backup agent.jpeg",
+      "bytes": 63268
+    },
+    {
+      "path": "public/New folder/Black White Minimal Real Estate Business Email Signature.png",
+      "bytes": 80692
+    },
+    {
+      "path": "public/New folder/CMO.zip",
+      "bytes": 27285
+    },
+    {
+      "path": "public/New folder/Nyrix Agents.zip",
+      "bytes": 721040
+    },
+    {
+      "path": "public/New folder/Sair.zip",
+      "bytes": 26795
+    },
+    {
+      "path": "public/newsletter agent.jpeg",
+      "bytes": 60920
+    },
+    {
+      "path": "public/people/advisor-mashhood-rahman.webp",
+      "bytes": 33038
+    },
+    {
+      "path": "public/people/advisor-shamsul-islam.webp",
+      "bytes": 7888
+    },
+    {
+      "path": "public/people/ehtesham-malik.webp",
+      "bytes": 25872
+    },
+    {
+      "path": "public/people/huzaifa-faran.webp",
+      "bytes": 9640
+    },
+    {
+      "path": "public/people/sarim-bin-tahir.webp",
+      "bytes": 2002
+    },
+    {
+      "path": "public/personalized-writing agent.jpg",
+      "bytes": 465729
+    },
+    {
+      "path": "public/pharmacy stock keeper and reporter.jpeg",
+      "bytes": 52546
+    },
+    {
+      "path": "public/product-to-ad-poster.jpeg",
+      "bytes": 57774
+    },
+    {
+      "path": "public/proposal-craft.jpeg",
+      "bytes": 59332
+    },
+    {
+      "path": "public/prsonalized yt strategist.jpeg",
+      "bytes": 49878
+    },
+    {
+      "path": "public/reddithound.jpeg",
+      "bytes": 58176
+    },
+    {
+      "path": "public/resume builder.jpeg",
+      "bytes": 50208
+    },
+    {
+      "path": "public/resume screener.jpeg",
+      "bytes": 61624
+    },
+    {
+      "path": "public/robots.txt",
+      "bytes": 62
+    },
+    {
+      "path": "public/sa.jpg",
+      "bytes": 466091
+    },
+    {
+      "path": "public/sair th.jpg",
+      "bytes": 152053
+    },
+    {
+      "path": "public/SalesIQ AI The Conversational Data Analyst.jpeg",
+      "bytes": 67608
+    },
+    {
+      "path": "public/scrap recent news about company and dcide meeting tone.jpeg",
+      "bytes": 53860
+    },
+    {
+      "path": "public/sitemap.xml",
+      "bytes": 4287
+    },
+    {
+      "path": "public/travel agent.jpeg",
+      "bytes": 59000
+    },
+    {
+      "path": "public/twitter-sentiment-analysis.jpeg",
+      "bytes": 57780
+    },
+    {
+      "path": "public/your-outlook-manager.jpeg",
+      "bytes": 59788
+    },
+    {
+      "path": "public/youtub auto description writer.jpeg",
+      "bytes": 49508
+    },
+    {
+      "path": "public/youtube-summarizer.jpeg",
+      "bytes": 56682
+    }
+  ],
+  "root_config_files": [
+    "package.json",
+    "package-lock.json",
+    "tailwind.config.js",
+    "postcss.config.js",
+    ".gitignore",
+    "README.md"
+  ]
+}
