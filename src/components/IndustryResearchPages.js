@@ -4,7 +4,7 @@ import React from "react";
 import { Link, useParams } from "react-router-dom";
 import { ArrowUpRight, ArrowRight, ChevronRight } from "lucide-react";
 import EmphasizedTitle from "./EmphasizedTitle";
-import { industries, industryIntroduction, researchIntroduction, researchThemes } from "../content/industryContent";
+import { industries, industryIntroduction, kinluSimulators, researchIntroduction, researchThemes } from "../content/industryContent";
 import "./IndustryResearchPages.css";
 
 function Breadcrumb({ company = false, current }) {
@@ -28,6 +28,37 @@ function Conversation({ industry = false }) {
   );
 }
 
+function KinluSimulators() {
+  return (
+    <section className="site-container ir-simulators" id="kinlu-simulators" aria-labelledby="ir-simulators-title">
+      <div className="ir-simulator-panel">
+        <div className="ir-simulator-intro">
+          <h2 id="ir-simulators-title">KINLU industry simulators</h2>
+          <p>Explore how the same enterprise AI platform supports different decisions across industries. Use a simulator to challenge assumptions and see what a tailored solution would need to do.</p>
+          <Link className="text-link" to="/products/kinlu">Explore the KINLU platform <ArrowUpRight size={16} aria-hidden="true" /></Link>
+        </div>
+        <div className="ir-simulator-content">
+          <p id="ir-simulator-note" className="ir-simulator-note">Interactive scenarios use synthetic data and illustrative outcomes. Simulators open in a new tab.</p>
+          <ul className="ir-simulator-list">
+            {kinluSimulators.map(({ sector, scenario, href }) => (
+              <li key={sector} className="ir-simulator-row">
+                <div>
+                  <h3>KINLU <span aria-hidden="true">|</span> {sector}</h3>
+                  <p>{scenario}</p>
+                </div>
+                <a className="text-link" href={href} target="_blank" rel="noopener noreferrer"
+                  aria-label={`Open simulator for ${sector}`} aria-describedby="ir-simulator-note">
+                  Open simulator <ArrowUpRight size={16} aria-hidden="true" />
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 export function IndustriesPage() {
   return (
     <div className="enterprise-page ir-page ir-industries-page">
@@ -39,6 +70,7 @@ export function IndustriesPage() {
       <figure className="site-container ir-panorama">
         <img src="/media/enterprise/industries-band.webp" alt="Seven glass planes connected by a violet signal path." width="2064" height="512" fetchpriority="high" />
       </figure>
+      <KinluSimulators />
       <section className="site-container ir-directory" aria-labelledby="ir-directory-title">
         <div className="ir-section-intro">
           <h2 id="ir-directory-title">Explore industries</h2>
@@ -84,6 +116,8 @@ export function IndustryPage() {
   const relatedGroups = [
     { title: "Products", links: industry.productLinks },
     { title: "Solutions", links: industry.solutionLinks },
+    { title: "Simulators", links: industry.simulatorLink ? [industry.simulatorLink] : [] },
+    { title: "Case studies", links: industry.caseStudyLinks ?? [] },
     { title: "How we work", links: industry.deliveryLinks },
   ].filter((group) => group.links.length > 0);
 

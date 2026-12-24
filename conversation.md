@@ -666,3 +666,13 @@ All tasks from Q001 through Q008 in `TASKS.md` are fully implemented, verified, 
 
 - Resolved the footer and privacy conflicts with the enterprise versions, which already include the company identity. Restored 20 missing production images in the original working copy and verified their Git blobs match the merge.
 - The widget opens directly to chat. Navigation, enquiry review, citations, and streaming retain their existing paths. Widget and backend checks passed.
+
+### Task Assignment — Q015 KINLU enterprise simulators
+
+- Lead owns the Industries pages, simulator catalog and disclosure, shared site styling, verification and release.
+- Product copy collaborator owns only src/content/enterpriseOfferContent.js and the KINLU entry in src/content/pageMetadata.js. Use the approved enterprise brief and the existing product model. Keep routes and visuals in place. Verify the two-file diff and report it for lead review. No commits or release actions.
+
+### Lead Developer Review — Q015
+
+- The Industries hub presents three labeled simulations with synthetic data disclosures and a link to the KINLU platform. KINLU explains predictive model deployment and integrated Voice AI. Travel & Hospitality links to the simulators, and Banking & Finance points to the existing private voice proof of concept.
+- The production build, responsive preview and knowledge checks passed. The full test suite matched the pre-change baseline by test name.

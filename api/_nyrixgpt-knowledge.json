@@ -69,7 +69,7 @@
     "id": "product_kinlu",
     "title": "KINLU",
     "path": "/products/kinlu",
-    "text": "An automated machine-learning platform that understands a business question, builds, trains and hosts the model, and returns live predictions 24/7. Works with the systems and data you already use, from CRM and ERP platforms to spreadsheets and marketing tools."
+    "text": "KINLU is an enterprise predictive intelligence platform that works across industries. Describe what you want to predict in plain language and KINLU builds, trains, deploys and monitors a machine learning model. Connect the data you already use, from CRM and ERP platforms to spreadsheets. Integrated KINLU Voice automates customer interactions in Urdu and English and captures signals that can inform churn prediction, customer segmentation and lifetime value forecasting."
   },
   {
     "id": "product_kinlu-voice",

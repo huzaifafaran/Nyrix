@@ -10,6 +10,24 @@ export const industryIntroduction = {
   description: "Every sector has different signals, constraints and operating rhythms. Nyrix combines decision sciences, machine learning and enterprise engineering to turn those realities into dependable intelligence.",
 };
 
+export const kinluSimulators = [
+  {
+    sector: "Aviation",
+    scenario: "Follow passenger reports across routes and spot recurring baggage, refund and service issues while teams can still act.",
+    href: "https://sarim-nyrix.github.io/kinlu-pia-demo/",
+  },
+  {
+    sector: "Cargo",
+    scenario: "Trace enquiries across cargo stations, spot recurring issues on a flight and investigate what could cause delays.",
+    href: "https://sarim-nyrix.github.io/kinlu-cargo-demo/",
+  },
+  {
+    sector: "Group",
+    scenario: "Connect signals across a group of companies to surface shared inventory, collections and service risks for leadership.",
+    href: "https://sarim-nyrix.github.io/kinlu-demo-group/",
+  },
+];
+
 export const industries = [
   {
     slug: "banking-finance",
@@ -28,6 +46,7 @@ export const industries = [
       { title: "Private AI decision support", description: "Deploy models and workflows in an approved private environment with clear governance." },
     ],
     outcomes: ["More relevant engagement.", "Earlier intervention.", "Stronger control over sensitive data."],
+    caseStudyLinks: [{ label: "Private banking voice proof of concept", href: "/case-studies/private-bank-voice-poc" }],
     productLinks: [product("KINLU", "kinlu"), product("KINLU Voice", "kinlu-voice")],
     solutionLinks: [solution("Audience intelligence", "audience"), solution("Contact centre intelligence", "contact-centre"), solution("Decision sciences", "decision-sciences")],
     deliveryLinks: [],
@@ -133,6 +152,7 @@ export const industries = [
       { title: "Demand and operational visibility", description: "Understand movement, capacity and handling signals." },
     ],
     outcomes: ["Faster answers.", "Clearer commercial decisions.", "More visible operations."],
+    simulatorLink: { label: "Aviation and cargo simulators", href: "/industries#kinlu-simulators" },
     productLinks: [product("KINLU Voice", "kinlu-voice")],
     solutionLinks: [solution("Contact centre intelligence", "contact-centre"), solution("Cargo intelligence", "cargo"), solution("Inventory & planning", "inventory-planning")],
     deliveryLinks: [],

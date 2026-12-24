@@ -84,20 +84,20 @@ export const solutionDomains = [
 export const enterpriseProducts = [
   {
     id: "kinlu", slug: "kinlu", name: "KINLU", title: "KINLU",
-    headline: "Your data science team, just a prompt away.",
-    description: "An automated machine-learning platform that understands a business question, builds, trains and hosts the model, and returns live predictions 24/7.",
+    headline: "Build predictive models from business questions.",
+    description: "KINLU is an enterprise predictive intelligence platform that works across industries. Describe what you want to predict in plain language and KINLU builds, trains, deploys and monitors a machine learning model.",
     href: "/products/kinlu", image: media("kinlu-flow-landscape"), imageSmall: media("kinlu-flow-landscape-768"),
     imageAlt: "Glass platforms joined by a continuous violet path, illustrating a question becoming working intelligence.",
     imageWidth: 1672, imageHeight: 941,
     category: "Predictive intelligence", status: "Product",
-    integration: "Works with the systems and data you already use, from CRM and ERP platforms to spreadsheets and marketing tools.",
+    integration: "Connect the data you already use, from CRM and ERP platforms to spreadsheets. Integrated KINLU Voice automates customer interactions in Urdu and English and captures signals that can inform churn prediction, customer segmentation and lifetime value forecasting.",
     steps: [
-      { title: "Understand intent", description: "Start with the intent behind your business question." },
+      { title: "Define the question", description: "Describe what you need to predict in plain language, from demand and revenue to inventory needs." },
       { title: "Build & train", description: "Build and train the model around that question." },
-      { title: "Host & monitor", description: "Host the model and monitor its operation." },
+      { title: "Deploy & monitor", description: "Deploy the model and monitor it continuously." },
       { title: "Predict 24/7", description: "Return live predictions to the workflows that need them." },
     ],
-    industry: { label: "Explore industry applications", href: "/industries" },
+    industry: { label: "Explore KINLU simulators", href: "/industries#kinlu-simulators" },
   },
   {
     id: "kinlu-voice", slug: "kinlu-voice", name: "KINLU Voice", title: "KINLU Voice",

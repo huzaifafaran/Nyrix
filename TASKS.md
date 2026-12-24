@@ -76,3 +76,9 @@ Status vocabulary: TODO / IN PROGRESS / BLOCKED / READY FOR REVIEW / APPROVED / 
 - **In progress.** Merge the enterprise branch into main, retain production images, and remove the Blueprint feature from the widget and API.
 
 - **Ready for release checks.** The merge retains the enterprise footer, the company identity in the privacy notice, and all production images. Blueprint UI, API fields, and model routing are removed. The 26 widget tests and 25 API and knowledge tests passed.
+
+## Q015 · KINLU enterprise simulators
+
+- **In progress.** Add the verified Aviation, Cargo and Group simulators to Industries. Explain the sample data and how Nyrix uses simulation to test a workflow before engineering a tailored solution. Carry the shared predictive and Voice AI positioning into KINLU. Verify the rendered layout and the simulator links before release.
+
+- **Verified for release.** The production build generated all 29 canonical pages. Browser checks covered the simulator layout at five viewport widths, the product and Travel & Hospitality links, and the existing bank proof-of-concept link. The hosted Aviation, Cargo and Group demos each started a guided tour. The full suite had the same 27 failing tests as the pre-change baseline.
